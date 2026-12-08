@@ -2,6 +2,8 @@
 
 A React and TypeScript workspace for student certificates, event requests and approval history. The Express API keeps all three portals on the same PostgreSQL database.
 
+Source code: https://github.com/pranavsunilkumar/CerTrack_v2. See the sections below for setup, demo accounts and tests.
+
 ## Run locally
 
 The configured workspace preview runs at **http://127.0.0.1:5174** with the API on port 3302. Its local PostgreSQL container is `certrack-dev`, with records in the Docker volume `certrack-dev-data`. To restart this setup, run `docker start certrack-dev certrack-mail`, then `npm start` in `backend` and `npm run dev -- --host 127.0.0.1 --port 5174 --strictPort` in `frontend`. Keep the existing local `backend/.env` for this setup.
